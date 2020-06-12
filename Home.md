@@ -57,7 +57,7 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 **********FATHER-Mr. <a href="https://www.facebook.com/gyan.shankar.146"> GYAN SHANKAR PANDEY </a>(VICE PRINCIPAL OF SHREE GANDHI SMARAK INTER COLLEGE)**********
 
-**********MOTHER-Mrs.MADHAVI PANDEY(HOUSEWIFE)**********
+**********MOTHER-Mrs.<a href="https://www.facebook.com/profile.php?id=100022267332008&ref=br_rs"> MADHAVI PANDEY</a>(HOUSEWIFE)**********
 
 **********ELDER BROTHER-ANKUR PANDEY(PURSUING BTECH WITH MECHANICAL TRADE)**********
 
