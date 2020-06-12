@@ -23,7 +23,7 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 
 
-**********MATRICULATION FROM SANT PUSHPA INTER COLLEGE ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)**********
+**********MATRICULATION FROM <a href = "https://www.facebook.com/pages/Sant-Pushpa-Intermediate-College-Dhadha-Hata-Kushinagar/1374881279506015?ref=br_rs"> SANT PUSHPA INTER COLLEGE</a> ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)**********
 
 
 
