@@ -2,26 +2,29 @@
 
 ********************************__****HI****__********************************
 
+
 ****MY SELF**** 
 
-
+![coollogo_com-4620486](https://user-images.githubusercontent.com/66781609/84534751-2298bc00-ad08-11ea-9323-12775f7334c3.png)
 
 ![20200612_232803](https://user-images.githubusercontent.com/66781609/84533427-bc129e80-ad05-11ea-84eb-8958f0e1ca34.jpg)
 
 
-`__AN INDIAN CITIZEN__
+`__**********_AN INDIAN CITIZEN__**********_
 
 ![india-flag-waving-animated-gif-11](https://user-images.githubusercontent.com/66781609/84499927-337a0b00-acd1-11ea-8426-b45f2dfad549.gif)
 
 
-PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
 
 ![coollogo_com-180344679](https://user-images.githubusercontent.com/66781609/84531685-92a44380-ad02-11ea-844d-d346638dcc23.png)
 
+PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/">****** MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY******</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
 
-MATRICULATION FROM SANT PUSHPA INTER COLLEGE ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)
+**********MATRICULATION FROM SANT PUSHPA INTER COLLEGE ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)**********
 
-INTERMIADTE FROM SHRI GANDHI SMARAK INTER COLLEGE,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)
+
+**********INTERMIADTE FROM SHRI GANDHI SMARAK INTER COLLEGE,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)**********
+
 
 ![coollogo_com-116111012](https://user-images.githubusercontent.com/66781609/84532410-d481b980-ad03-11ea-8ae6-ec6f179fd150.png)
 
