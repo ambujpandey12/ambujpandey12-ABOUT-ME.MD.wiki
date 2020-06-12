@@ -61,7 +61,7 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 **********ELDER BROTHER-<a href="https://www.facebook.com/profile.php?id=100012822369937&ref=br_rs"> ANKUR PANDEY</a>(PURSUING BTECH WITH MECHANICAL TRADE)**********
 
-**********YOUNGER BROTHER-ANOOP PANDEY**********
+**********YOUNGER BROTHER-<a href="https://www.facebook.com/profile.php?id=100051271690553&ref=br_rs">ANOOP PANDEY</a>**********
 
 **********GRANDFATHER-LATE VIJENDRA PRATAP PANDEY(TEACHER)**********
 
