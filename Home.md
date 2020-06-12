@@ -16,7 +16,7 @@ PURSUING BTECH FROM Madan Mohan Malaviya University of Technology(CHEMICAL ENGIN
 
 [mmm.txt](https://github.com/ambujpandey12/AMBUJ-PANDEY/files/4770652/mmm.txt)
 
-QUALIFICATION BACKGROUND
+![AN7](https://user-images.githubusercontent.com/66781609/84518796-da20d480-acee-11ea-9cda-cd0f7c075d8e.jpg)
 __
 
 MATRICULATION FROM SANT PUSHPA INTER COLLEGE ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)
