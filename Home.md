@@ -49,9 +49,9 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 ******************ADDRESS******************
 
-******************BIRTHPLACE-MANGALPUR,SIRSIYA KHOYIYA,KUSHINAGAR******************
+******************BIRTHPLACE-<a href="https://villageinfo.in/uttar-pradesh/kushinagar/padrauna/mangalpur.html">MANGALPUR </a>,SIRSIYA KHOYIYA,KUSHINAGAR******************
 
-******************WORKPLACE-WARD NO 25 ,INDRANAGAR ,HATA ,KUSHINAGAR******************
+******************WORKPLACE-WARD NO 25 ,INDRANAGAR ,<a href="https://www.google.com/maps/search/?api=1&query=Hata%2C+Kushinagar+Pin-274203">HATA</a> ,KUSHINAGAR******************
 
 ******************FIRST CRIED ON-12 APRIL2002******************
 
