@@ -69,7 +69,12 @@ SWIMMING
 
 CRICKET
 
+
+![DHONI](https://user-images.githubusercontent.com/66781609/84516217-194d2680-aceb-11ea-8c68-0d9179e91bf1.gif)
+)
+
 ROMANTIC SONGS
+
 
 ![source (1)](https://user-images.githubusercontent.com/66781609/84515927-bbb8da00-acea-11ea-898d-c50c94388aca.gif)
 
