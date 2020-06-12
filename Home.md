@@ -14,8 +14,6 @@ MY SELF AMBUJ PANDEY
 
 PURSUING BTECH FROM <a    href="mmmut.ac.in"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
 
-[mmm.txt](https://github.com/ambujpandey12/AMBUJ-PANDEY/files/4770652/mmm.txt)
-
 ![AN7](https://user-images.githubusercontent.com/66781609/84518796-da20d480-acee-11ea-9cda-cd0f7c075d8e.jpg)
 
 
