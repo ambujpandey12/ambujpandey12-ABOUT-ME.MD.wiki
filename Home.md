@@ -57,8 +57,10 @@ GRANDMOTHER-TARA DEVI
 
 HOBBIES
 
+
 WANDER
 
+![let-your-mind-wander](https://user-images.githubusercontent.com/66781609/84515257-d8a0dd80-ace9-11ea-8753-11eb6c5c7b51.gif)
 
 SWIMMING
 
