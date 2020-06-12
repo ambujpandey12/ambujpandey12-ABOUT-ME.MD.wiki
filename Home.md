@@ -12,7 +12,7 @@ MY SELF AMBUJ PANDEY
 ![india-flag-waving-animated-gif-11](https://user-images.githubusercontent.com/66781609/84499927-337a0b00-acd1-11ea-8426-b45f2dfad549.gif)
 
 
-PURSUING BTECH FROM <a    href="mmmut.ac.in"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
+PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
 
 ![AN7](https://user-images.githubusercontent.com/66781609/84518796-da20d480-acee-11ea-9cda-cd0f7c075d8e.jpg)
 
