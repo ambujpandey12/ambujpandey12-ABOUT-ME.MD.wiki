@@ -28,7 +28,7 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 
 
-**********INTERMIADTE FROM SHRI GANDHI SMARAK INTER COLLEGE,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)**********
+**********INTERMIADTE FROM <a href="https://www.facebook.com/sgsichatakuahinagar/"> SHRI GANDHI SMARAK INTER COLLEGE</a>,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)**********
 
 
 ![coollogo_com-116111012](https://user-images.githubusercontent.com/66781609/84532410-d481b980-ad03-11ea-8ae6-ec6f179fd150.png)
