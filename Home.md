@@ -4,7 +4,7 @@
 
 
 
-****MY SELF**** 
+******************************************************MY SELF****************************************************** 
 
 ![coollogo_com-4620486](https://user-images.githubusercontent.com/66781609/84534751-2298bc00-ad08-11ea-9323-12775f7334c3.png)
 
@@ -67,9 +67,9 @@ PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA U
 
 **********YOUNGER BROTHER-<a href="https://www.facebook.com/profile.php?id=100051271690553&ref=br_rs">ANOOP PANDEY</a>**********
 
-**********GRANDFATHER-LATE VIJENDRA PRATAP PANDEY(TEACHER)**********
+********************GRANDFATHER-LATE VIJENDRA PRATAP PANDEY(TEACHER)********************
 
-**********GRANDMOTHER-TARA DEVI**********
+********************GRANDMOTHER-TARA DEVI********************
 
 ![20200612_223244](https://user-images.githubusercontent.com/66781609/84531363-232e5400-ad02-11ea-95a3-598afb874dae.jpg)
 
