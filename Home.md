@@ -4,7 +4,7 @@ HEY
 
 MY SELF AMBUJ PANDEY
 
-![20191212_143935](https://user-images.githubusercontent.com/66781609/84499039-60c5b980-accf-11ea-9eb7-9df4d11c34c9.jpg)
+![20200612_232803](https://user-images.githubusercontent.com/66781609/84533427-bc129e80-ad05-11ea-84eb-8958f0e1ca34.jpg)
 
 
 `__AN INDIAN CITIZEN__
