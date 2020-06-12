@@ -22,26 +22,26 @@
 
 ![coollogo_com-180344679](https://user-images.githubusercontent.com/66781609/84531685-92a44380-ad02-11ea-844d-d346638dcc23.png)
 
-PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
+****.****PURSUING BTECH FROM <a    href="http://www.mmmut.ac.in/"> MADAN MOHAN MALAVIYA UNIVERSITY OF TECHNOLOGY</a>(CHEMICAL ENGINEERING ) ,GORAKHPUR
 
 
 
 
-**********MATRICULATION FROM <a href = "https://www.facebook.com/pages/Sant-Pushpa-Intermediate-College-Dhadha-Hata-Kushinagar/1374881279506015?ref=br_rs"> SANT PUSHPA INTER COLLEGE</a> ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)**********
+****.**************MATRICULATION FROM <a href = "https://www.facebook.com/pages/Sant-Pushpa-Intermediate-College-Dhadha-Hata-Kushinagar/1374881279506015?ref=br_rs"> SANT PUSHPA INTER COLLEGE</a> ,DHADHA,HATA,KUSHINAGAR WITH 91%(TOPPER OFSCHOOL THAT YEAR)**********
 
 
 
 
-**********INTERMIADTE FROM <a href="https://www.facebook.com/sgsichatakuahinagar/"> SHRI GANDHI SMARAK INTER COLLEGE</a>,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)**********
+****.**************INTERMIADTE FROM <a href="https://www.facebook.com/sgsichatakuahinagar/"> SHRI GANDHI SMARAK INTER COLLEGE</a>,HATA,KUSHINAGAR WITH 88% (TOPPER OF SCHOOL ALSO)**********
 
 
 ![coollogo_com-116111012](https://user-images.githubusercontent.com/66781609/84532410-d481b980-ad03-11ea-8ae6-ec6f179fd150.png)
 
-************RIGHT HAND BATSMAN WITH CAPTAIN OF CHEMICAL BRANCH AT UNIVERSITY LEVEL************
+******.******************RIGHT HAND BATSMAN WITH CAPTAIN OF CHEMICAL BRANCH AT UNIVERSITY LEVEL************
 
-************DISTRICT LEVEL SWIMMER************
+******.******************DISTRICT LEVEL SWIMMER************
 
-************GOOD KNOWLEDGE ABOUT PSYCHOLOGY OF BUSINESS DEVELOPMENT************
+******.******************GOOD KNOWLEDGE ABOUT PSYCHOLOGY OF BUSINESS DEVELOPMENT************
 
 ![coollogo_com-12592440](https://user-images.githubusercontent.com/66781609/84532046-2fff7780-ad03-11ea-8629-2ad845f9ef1c.png)
 
