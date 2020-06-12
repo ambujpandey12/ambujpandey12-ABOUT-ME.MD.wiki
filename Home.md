@@ -1,8 +1,10 @@
- Welcome to the AMBUJ-PANDEY ABOUT ME BLOG
+![welcome-sign-animation-2017](https://user-images.githubusercontent.com/66781609/84533620-20356280-ad06-11ea-89d0-0c614bac06a2.gif)
 
-HEY
+********************************__****HI****__********************************
 
-MY SELF AMBUJ PANDEY
+****MY SELF**** 
+
+
 
 ![20200612_232803](https://user-images.githubusercontent.com/66781609/84533427-bc129e80-ad05-11ea-84eb-8958f0e1ca34.jpg)
 
